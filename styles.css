@@ -1,0 +1,221 @@
+/* MisterProLab — misterprolab.it
+   Brand: verde #0E5A3C, oro #D4AF37. Font: Montserrat (titoli), Inter (testo). */
+
+:root {
+  --verde: #0E5A3C;
+  --verde-scuro: #0A3D28;
+  --verde-chiaro: #E7F2EC;
+  --oro: #D4AF37;
+  --oro-scuro: #B8942A;
+  --testo: #1C2420;
+  --testo-soft: #4A5750;
+  --sfondo: #FFFFFF;
+  --sfondo-alt: #F5F8F6;
+  --bordo: #DCE6DF;
+  --raggio: 14px;
+  --ombra: 0 6px 24px rgba(10, 61, 40, 0.10);
+  --max: 1080px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  color: var(--testo);
+  background: var(--sfondo);
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+h1, h2, h3, .font-titolo {
+  font-family: "Montserrat", "Inter", sans-serif;
+  line-height: 1.2;
+}
+
+img { max-width: 100%; display: block; }
+a { color: var(--verde); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+/* ---------- Header ---------- */
+.header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255,255,255,0.96);
+  border-bottom: 1px solid var(--bordo);
+  backdrop-filter: blur(6px);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 10px 20px; max-width: var(--max); margin: 0 auto;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand:hover { text-decoration: none; }
+.brand img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
+.brand-nome {
+  font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 1.05rem;
+  color: var(--verde); letter-spacing: 0.2px; white-space: nowrap;
+}
+.nav { display: flex; gap: 18px; align-items: center; }
+.nav a { color: var(--testo); font-weight: 600; font-size: 0.95rem; }
+.nav a:hover { color: var(--verde); text-decoration: none; }
+.nav .btn { padding: 8px 16px; font-size: 0.9rem; }
+
+/* ---------- Bottoni ---------- */
+.btn {
+  display: inline-block; padding: 13px 24px; border-radius: 999px;
+  font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 0.98rem;
+  text-align: center; transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn:hover { text-decoration: none; transform: translateY(-1px); }
+.btn-oro { background: var(--oro); color: #1C2420; box-shadow: 0 4px 14px rgba(212,175,55,.35); }
+.btn-oro:hover { background: var(--oro-scuro); color: #fff; }
+.btn-verde { background: var(--verde); color: #fff; }
+.btn-verde:hover { background: var(--verde-scuro); color: #fff; }
+.btn-outline { border: 2px solid rgba(255,255,255,.85); color: #fff; }
+.btn-outline:hover { background: rgba(255,255,255,.12); color: #fff; }
+.btn-outline-verde { border: 2px solid var(--verde); color: var(--verde); }
+.btn-outline-verde:hover { background: var(--verde-chiaro); color: var(--verde-scuro); }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(160deg, var(--verde-scuro) 0%, var(--verde) 60%, #12805A 100%);
+  color: #fff; padding: 56px 0 64px; text-align: center; position: relative; overflow: hidden;
+}
+.hero::after {
+  content: ""; position: absolute; left: 50%; bottom: -140px; transform: translateX(-50%);
+  width: 520px; height: 520px; border: 2px solid rgba(255,255,255,.14); border-radius: 50%;
+}
+.hero-logo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; margin: 0 auto 20px; border: 3px solid rgba(255,255,255,.35); position: relative; z-index: 1; }
+.hero h1 { font-size: clamp(1.9rem, 6vw, 3.1rem); font-weight: 800; max-width: 760px; margin: 0 auto 14px; position: relative; z-index: 1; }
+.hero h1 .oro { color: var(--oro); }
+.hero p { max-width: 620px; margin: 0 auto 28px; font-size: 1.08rem; color: #E4F0E9; position: relative; z-index: 1; }
+.hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; position: relative; z-index: 1; }
+.hero-badge {
+  display: inline-block; background: rgba(212,175,55,.18); color: #F5D67A;
+  border: 1px solid rgba(212,175,55,.5); border-radius: 999px;
+  padding: 5px 14px; font-size: .82rem; font-weight: 700; letter-spacing: .4px;
+  text-transform: uppercase; margin-bottom: 18px; position: relative; z-index: 1;
+}
+
+/* ---------- Sezioni ---------- */
+.section { padding: 64px 0; }
+.section-alt { background: var(--sfondo-alt); }
+.section-verde { background: var(--verde); color: #fff; }
+.kicker {
+  font-family: "Montserrat", sans-serif; font-weight: 700; font-size: .8rem;
+  letter-spacing: 1.6px; text-transform: uppercase; color: var(--oro-scuro); margin-bottom: 10px;
+}
+.section-verde .kicker { color: #F5D67A; }
+.section h2 { font-size: clamp(1.5rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 12px; }
+.section .lead { font-size: 1.05rem; color: var(--testo-soft); max-width: 680px; margin-bottom: 36px; }
+.section-verde .lead { color: #DCEFE4; }
+.centro { text-align: center; }
+.centro .lead { margin-left: auto; margin-right: auto; }
+
+/* ---------- Card funzioni ---------- */
+.grid { display: grid; gap: 18px; }
+.grid-3 { grid-template-columns: 1fr; }
+.grid-2 { grid-template-columns: 1fr; }
+.card {
+  background: #fff; border: 1px solid var(--bordo); border-radius: var(--raggio);
+  padding: 24px; box-shadow: var(--ombra);
+}
+.card h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 8px; color: var(--verde-scuro); }
+.card p { color: var(--testo-soft); font-size: .96rem; }
+.card .icona { font-size: 1.7rem; margin-bottom: 12px; }
+
+/* ---------- Prezzo / passi ---------- */
+.prezzo-box {
+  background: #fff; color: var(--testo); border-radius: var(--raggio);
+  padding: 28px; box-shadow: var(--ombra); max-width: 560px; margin: 0 auto 36px; text-align: center;
+}
+.prezzo-box .grande { font-family: "Montserrat", sans-serif; font-size: 2rem; font-weight: 800; color: var(--verde); }
+.prezzo-box .grande .oro { color: var(--oro-scuro); }
+.prezzo-box p { color: var(--testo-soft); margin-top: 6px; }
+
+.passi { display: grid; gap: 18px; grid-template-columns: 1fr; max-width: 900px; margin: 0 auto; }
+.passo {
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.22);
+  border-radius: var(--raggio); padding: 22px; text-align: left;
+}
+.passo .num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border-radius: 50%; background: var(--oro); color: #1C2420;
+  font-family: "Montserrat", sans-serif; font-weight: 800; margin-bottom: 12px;
+}
+.passo h3 { font-size: 1.02rem; margin-bottom: 6px; }
+.passo p { color: #DCEFE4; font-size: .95rem; }
+
+/* ---------- Libri ---------- */
+.libro-card {
+  background: #fff; border: 1px solid var(--bordo); border-radius: var(--raggio);
+  box-shadow: var(--ombra); overflow: hidden; display: flex; flex-direction: column;
+}
+.libro-card .copertina { background: var(--verde-chiaro); padding: 22px; display: flex; justify-content: center; }
+.libro-card .copertina img { width: 190px; border-radius: 6px; box-shadow: 0 10px 28px rgba(10,61,40,.28); }
+.libro-card .corpo { padding: 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.libro-card h3 { font-size: 1.18rem; font-weight: 800; color: var(--verde-scuro); }
+.libro-card .sottotitolo { color: var(--testo-soft); font-size: .96rem; }
+.tag {
+  display: inline-block; align-self: flex-start; background: var(--verde-chiaro); color: var(--verde-scuro);
+  border-radius: 999px; padding: 3px 12px; font-size: .78rem; font-weight: 700; letter-spacing: .3px;
+}
+.tag-oro { background: #FBF3D9; color: var(--oro-scuro); }
+.libro-card ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.libro-card ul li { padding-left: 22px; position: relative; color: var(--testo-soft); font-size: .95rem; }
+.libro-card ul li::before { content: "✓"; position: absolute; left: 0; color: var(--verde); font-weight: 800; }
+.libro-card .prezzo { font-family: "Montserrat", sans-serif; font-weight: 800; color: var(--verde); font-size: 1.05rem; }
+.libro-card .azioni { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; padding-top: 8px; }
+
+/* ---------- Pagina libro ---------- */
+.libro-hero { padding: 48px 0 8px; }
+.libro-layout { display: grid; gap: 28px; grid-template-columns: 1fr; align-items: start; }
+.libro-layout .copertina-grande { max-width: 300px; margin: 0 auto; }
+.libro-layout .copertina-grande img { border-radius: 8px; box-shadow: 0 14px 36px rgba(10,61,40,.30); }
+.capitoli { list-style: none; display: grid; gap: 10px; }
+.capitoli li {
+  background: #fff; border: 1px solid var(--bordo); border-radius: 10px; padding: 13px 16px;
+  display: flex; gap: 12px; align-items: baseline;
+}
+.capitoli .cap-num { font-family: "Montserrat", sans-serif; font-weight: 800; color: var(--oro-scuro); flex: none; }
+.capitoli b { color: var(--verde-scuro); }
+.capitoli span { color: var(--testo-soft); font-size: .93rem; }
+.nota { font-size: .88rem; color: var(--testo-soft); }
+
+/* ---------- Community ---------- */
+.community-card { text-align: center; }
+.community-card .btn { margin-top: 14px; }
+
+/* ---------- CTA finale / footer ---------- */
+.cta-finale { text-align: center; }
+.cta-finale .btn { margin: 6px; }
+.footer { background: var(--verde-scuro); color: #CBE3D5; padding: 44px 0 30px; }
+.footer-inner { display: grid; gap: 26px; grid-template-columns: 1fr; }
+.footer .brand-nome { color: #fff; }
+.footer p { font-size: .93rem; max-width: 360px; }
+.footer h4 { font-family: "Montserrat", sans-serif; color: #fff; font-size: .95rem; margin-bottom: 12px; }
+.footer ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.footer a { color: #CBE3D5; }
+.footer a:hover { color: var(--oro); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.15); margin-top: 30px; padding-top: 18px; font-size: .85rem; text-align: center; color: #9DBFAC; }
+
+/* ---------- Responsive ---------- */
+@media (min-width: 700px) {
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .passi { grid-template-columns: repeat(3, 1fr); }
+  .footer-inner { grid-template-columns: 2fr 1fr 1fr; }
+}
+@media (min-width: 860px) {
+  .libro-layout { grid-template-columns: 300px 1fr; }
+  .libro-layout .copertina-grande { margin: 0; }
+}
+@media (max-width: 640px) {
+  .nav a:not(.btn) { display: none; }
+  .section { padding: 48px 0; }
+  .hero { padding: 44px 0 52px; }
+  .hero-cta .btn { width: 100%; max-width: 340px; }
+}
