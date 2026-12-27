@@ -8,3 +8,9 @@ services:
       - type: rewrite
         source: /libro
         destination: /libro.html
+      - type: rewrite
+        source: /coachboard
+        destination: /coachboard/index.html
+      - type: rewrite
+        source: /coachboard/
+        destination: /coachboard/index.html
